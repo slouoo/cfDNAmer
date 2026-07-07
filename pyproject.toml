@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfdnamer"
+version = "0.1.0"
+description = "Transformer model for cfDNA sequence and methylation modeling"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "cfDNAmer contributors" }
+]
+dependencies = [
+  "torch>=2.0",
+  "transformers>=4.30",
+  "numpy",
+  "orjson",
+  "matplotlib",
+  "scikit-learn"
+]
+
+[project.scripts]
+cfdnamer-train = "cfdnamer.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

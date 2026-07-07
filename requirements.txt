@@ -1,0 +1,7 @@
+torch>=2.0
+transformers>=4.30
+numpy
+orjson
+matplotlib
+scikit-learn
+

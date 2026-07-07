@@ -1,0 +1,10 @@
+{
+  "seq": "ACGTACGTACGTACGT",
+  "chrom": "1",
+  "pos": 123456,
+  "frag_len": 16,
+  "meth_pos": [3, 8, 12],
+  "meth_val": [1.0, 0.0, 1.0],
+  "meth_cov": [5, 3, 7]
+}
+
